@@ -3,7 +3,7 @@
 Repositório com meus estudos e práticas de testes manuais, feitos durante o curso de QA.
 
 ## Conteúdo
-- *Caderno de testes:* casos de teste
+- *Caderno de testes: * casos de teste
 - *Relatório de evidências*
 - *Relatório de bugs*
 
