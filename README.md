@@ -12,5 +12,5 @@ Métodos ágeis, Scrum, Kanban, Jira, BDD, Gherkin, SQL, Postman
 
 ## Sobre mim
 Tamires | QA Júnior, testes manuais
-LinkedIn: https://www.linkedin.com/in/tamirys-rafaelly-de-lima-769b17208?utm_source=share_via&utm_content=profile&utm_medium=member_ios
+LinkedIn: https://www.linkedin.com/in/tamirys-rafaelly-de-lima
 
